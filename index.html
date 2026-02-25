@@ -3,126 +3,107 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Bawli ❤️</title>
+<title>For My Queen ❤️</title>
+
 <style>
 body {
   margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background: linear-gradient(to right, #ff758c, #ff7eb3);
-  color: white;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #f5d27a;
   text-align: center;
-  overflow-x: hidden;
 }
 
 section {
-  padding: 60px 20px;
+  padding: 80px 20px;
 }
 
 h1 {
-  font-size: 40px;
-  animation: fadeIn 3s ease-in-out;
+  font-size: 48px;
+  letter-spacing: 2px;
+  animation: fadeIn 2s ease-in-out;
 }
 
-p {
-  font-size: 18px;
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
   max-width: 700px;
   margin: auto;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.2);
 }
 
 button {
-  padding: 12px 25px;
-  border: none;
-  background: white;
-  color: #ff4d6d;
+  padding: 14px 30px;
+  border: 2px solid gold;
+  background: transparent;
+  color: gold;
   font-size: 16px;
-  border-radius: 25px;
+  border-radius: 30px;
   cursor: pointer;
-  margin-top: 20px;
-  transition: 0.3s;
+  margin-top: 30px;
+  transition: 0.4s;
 }
 
 button:hover {
-  background: #ff4d6d;
-  color: white;
+  background: gold;
+  color: black;
+}
+
+footer {
+  padding: 30px;
+  background: rgba(0,0,0,0.3);
+  font-size: 18px;
 }
 
 @keyframes fadeIn {
   from {opacity: 0;}
   to {opacity: 1;}
 }
-
-.heart {
-  position: fixed;
-  top: -10px;
-  color: white;
-  animation: fall linear infinite;
-}
-
-@keyframes fall {
-  to {
-    transform: translateY(100vh);
-  }
-}
-
-footer {
-  margin-top: 50px;
-  padding: 20px;
-  background: rgba(0,0,0,0.2);
-}
 </style>
 </head>
 <body>
 
 <section>
-<h1>For My Bawli ❤️</h1>
-<p>You are the most beautiful blessing in my life.  
-No matter what happens, my heart beats only for you.</p>
-<button onclick="showLove()">Click If You Love Me 😘</button>
+<h1>To My Queen 👑</h1>
+<div class="card">
+<p>
+In this world full of noise,  
+you are my peace.  
+In this life full of uncertainty,  
+you are my forever.
+</p>
+<button onclick="royalLove()">Open My Heart ❤️</button>
+</div>
 </section>
 
 <section>
-<h2>Why I Love You 💕</h2>
-<p>Because your smile heals my stress.<br>
-Because your voice is my peace.<br>
-Because you understand me without words.<br>
-Because you are my future.</p>
-</section>
-
-<section>
-<h2>Our Journey 🌹</h2>
-<p>From strangers… to best friends…  
-From best friends… to soulmates…  
-And forever together ❤️</p>
+<h2>Why You Are My Forever</h2>
+<div class="card">
+<p>
+Your smile is my sunrise.  
+Your voice is my calm.  
+Your love is my strength.  
+And your heart… is my home.
+</p>
+</div>
 </section>
 
 <footer>
 Forever Yours,<br>
-Ravi 💖
+Ravi Raj Rai 👑
 </footer>
 
-<audio autoplay loop>
-  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
-</audio>
-
 <script>
-function showLove() {
-  alert("I Love You Bawli ❤️ Forever and Always!");
+function royalLove() {
+  alert("You are not just my love... You are my Queen. ❤️ Forever and Always.");
 }
-
-function createHeart() {
-  const heart = document.createElement('div');
-  heart.classList.add('heart');
-  heart.innerText = '❤️';
-  heart.style.left = Math.random() * 100 + 'vw';
-  heart.style.animationDuration = Math.random() * 3 + 2 + 's';
-  document.body.appendChild(heart);
-
-  setTimeout(() => {
-    heart.remove();
-  }, 5000);
-}
-
-setInterval(createHeart, 300);
 </script>
 
 </body>
